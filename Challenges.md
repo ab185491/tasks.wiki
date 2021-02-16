@@ -1,0 +1,3 @@
+The golden rule of git rebase is to never use it on public branches.
+
+The rebase moves all of the commits in master onto the tip of feature. The problem is that this only happened in local repository. All of the other developers are still working with the original master. Since rebasing results in brand new commits, Git will think that your master branch’s history has diverged from everybody else’s.
